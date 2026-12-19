@@ -1,0 +1,9 @@
+1. Create the public repository SheshmaJ/SheshmaJ on GitHub.
+2. Upload README.md to its root.
+3. Optional portrait: save your own headshot as profile.png in this folder.
+4. Run: python -m pip install -r requirements.txt
+5. Run: python generate.py profile.png
+6. Upload the generated portrait.svg to the same GitHub repository. Uncomment the portrait line near the top of README.md.
+The portrait is an original pixel-grid illustration, not your actual GitHub contribution graph.
+GitHub automatically displays your actual contribution graph below your profile content.
+The external statistics cards depend on third-party uptime/rate limits.
