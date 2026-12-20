@@ -63,14 +63,16 @@ I'm interested in opportunities in **Data Science, Research Data Analysis, Busin
 
 | Project | Explore |
 |---|---|
-| California Vegetation Risk | [Live dashboard](https://ads-508-final-project.onrender.com/) · [Video demo](https://github.com/SheshmaJ/ADS-508-Final-Project/blob/main/document/dashboard%20.mp4) |
+| California Vegetation Risk | [Live dashboard](https://ads-508-final-project.onrender.com/) |
 | Regional Electricity Demand Forecasting | [Live dashboard](https://electricity-demand-forecasting-tx-ca-ny.streamlit.app/) · [Project website](https://electricity-demand-forcaecasting.netlify.app) |
 | FDA Drug Shortage Analysis | [Live dashboard](https://fda-drug-shortage-dashboard.streamlit.app/) |
 | Predictive Banking Marketing Intelligence | [Live dashboard](https://predictive-banking-marketing-intelligence.streamlit.app/) |
+| WebMed – AI-Powered Adverse Drug Reaction Detection | [Live application](https://webmed-adr-detection.streamlit.app/) |
 
-## Featured Projects
 
-### [California Vegetation Risk and Tree Trimming Prioritization](https://github.com/SheshmaJ/ADS-508-Final-Project)
+## 🌟 Featured Projects
+
+### 🌲 [California Vegetation Risk and Tree Trimming Prioritization](https://github.com/SheshmaJ/ADS-508-Final-Project)
 
 End-to-end AWS machine learning solution for prioritizing vegetation management to support wildfire and outage prevention.
 
@@ -80,9 +82,9 @@ End-to-end AWS machine learning solution for prioritizing vegetation management 
 
 **Technologies:** Python, XGBoost, AWS S3, Athena, SageMaker, CloudWatch, Plotly.
 
-[![Dashboard](https://img.shields.io/badge/Live-Dashboard-148F77?style=for-the-badge)](https://ads-508-final-project.onrender.com/)
+[📊 Live dashboard](https://ads-508-final-project.onrender.com/)
 
-### [Regional Short-Term Electricity Demand Forecasting](https://github.com/SheshmaJ/ADS-506-Final-Project)
+### ⚡ [Regional Short-Term Electricity Demand Forecasting](https://github.com/SheshmaJ/ADS-506-Final-Project)
 
 Collaborative project forecasting daily electricity demand across California, Texas and New York using U.S. EIA data.
 
@@ -92,9 +94,9 @@ Collaborative project forecasting daily electricity demand across California, Te
 
 **Technologies:** R, Python, time-series forecasting, Quarto, Streamlit.
 
-[Live dashboard](https://electricity-demand-forecasting-tx-ca-ny.streamlit.app/) · [Project website](https://electricity-demand-forcaecasting.netlify.app)
+[📊 Live dashboard](https://electricity-demand-forecasting-tx-ca-ny.streamlit.app/) · [🌐 Project website](https://electricity-demand-forcaecasting.netlify.app)
 
-### [Predictive Banking Marketing Intelligence](https://github.com/SheshmaJ/Predictive-Banking-Marketing-Intelligence)
+### 🏦 [Predictive Banking Marketing Intelligence](https://github.com/SheshmaJ/Predictive-Banking-Marketing-Intelligence)
 
 Collaborative classification project to improve marketing campaign efficiency using 41,176 customer records.
 
@@ -104,35 +106,35 @@ Collaborative classification project to improve marketing campaign efficiency us
 
 **Technologies:** Python, scikit-learn, Random Forest, Streamlit.
 
-[Live dashboard](https://predictive-banking-marketing-intelligence.streamlit.app/)
+[📊 Live dashboard](https://predictive-banking-marketing-intelligence.streamlit.app/)
 
-### [FDA Drug Shortage ETL Pipeline](https://github.com/SheshmaJ/ADS-507-Final-Team-Project)
+### 💊 [FDA Drug Shortage ETL Pipeline](https://github.com/SheshmaJ/ADS-507-Final-Team-Project)
 
 End-to-end ETL pipeline integrating FDA datasets to analyze drug shortages and manufacturer risk.
 
-[Live dashboard](https://fda-drug-shortage-dashboard.streamlit.app/)
+[📊 Live dashboard](https://fda-drug-shortage-dashboard.streamlit.app/)
 
-### [Influenza Outbreak Severity Forecasting](https://github.com/SheshmaJ/Predicting-Influenza-Outbreak-Severity-Using-Machine-Learning)
+### 🦠 [Influenza Outbreak Severity Forecasting](https://github.com/SheshmaJ/Predicting-Influenza-Outbreak-Severity-Using-Machine-Learning)
 
 Developed regression models using CDC influenza surveillance data to forecast next-week influenza positivity, with an R Shiny dashboard for exploring regional forecasts and historical results.
 
 **Technologies:** R, XGBoost, Random Forest, R Shiny.
 
-[Dashboard source](https://github.com/SheshmaJ/Predicting-Influenza-Outbreak-Severity-Using-Machine-Learning/blob/main/app.R)
+[💻 Dashboard source](https://github.com/SheshmaJ/Predicting-Influenza-Outbreak-Severity-Using-Machine-Learning/blob/main/app.R)
 
-### [WebMD Adverse Drug Reaction Detection](https://github.com/SheshmaJ/Webmd-Adverse-Drug-Reaction-Detection-using-NLP-Machine-Learning-and-Deep-Learning)
+### 🧬 [WebMD Adverse Drug Reaction Detection](https://github.com/SheshmaJ/Webmd-Adverse-Drug-Reaction-Detection-using-NLP-Machine-Learning-and-Deep-Learning)
 
-Developed an NLP and deep learning pipeline to classify patient reviews into known adverse reactions, potential signals and no adverse reaction mention. The Streamlit prototype is intended for research and education, not clinical decision-making.
+Developed an NLP and deep learning pipeline to classify patient reviews into known adverse reactions, potential signals and no adverse reaction mention. The Streamlit application is intended for research and education, not clinical decision-making.
 
-**Technologies:** Python, NLP, TensorFlow, scikit-learn, Streamlit.
+**Technologies:** Python, NLP, TensorFlow, scikit-learn, Streamlit, Hugging Face.
 
-[Dashboard documentation](https://github.com/SheshmaJ/Webmd-Adverse-Drug-Reaction-Detection-using-NLP-Machine-Learning-and-Deep-Learning#interactive-adr-dashboard)
+[🚀 Live application](https://webmed-adr-detection.streamlit.app/) 
+
 
 ## Additional Projects
 
 | Project | Focus |
 |---|---|
-| [Tailpipe CO₂ Emissions Prediction](https://github.com/SheshmaJ/Predictive-modelling-of-Tailpipe-CO2-emission-for-Early-vehicle-Analysis) | Regression and environmental analytics |
 | [Vehicle Insurance Fraud Detection](https://github.com/SheshmaJ/Vehicle-Insurance-Fraud-detection) | Classification and risk analytics |
 | [IoT Room Occupancy Prediction](https://github.com/SheshmaJ/ADS502_FinalProject) | Sensor data and machine learning |
 | [House Price Prediction](https://github.com/SheshmaJ/House-Sales-Project) | Regression and housing analytics |
